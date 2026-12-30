@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Indian Stock Market Daily Summary</title>
+<title>BazaarBrief — Daily Indian Market Summary</title>
+<link rel="icon" type="image/svg+xml" href="daily_update_icon.svg">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <style>
@@ -25,12 +26,23 @@ body { background-color: #F7F5F0; color: #1F2937; font-family: 'Inter', ui-sans-
 <header class="bg-white border-b border-stone-200 sticky top-0 z-30">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-      <div>
-        <div class="flex flex-wrap items-center gap-2">
-          <span id="status-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-50 text-amber-800 border border-amber-200">Market Snapshot</span>
-          <span id="last-updated" class="text-xs font-medium text-stone-500">Post-Market Report</span>
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-stone-50 border border-stone-200 flex items-end justify-center gap-0.5 p-2 shadow-sm shrink-0" aria-hidden="true">
+          <span class="w-1.5 h-2.5 rounded-sm bg-rose-700"></span>
+          <span class="w-1.5 h-3.5 rounded-sm bg-stone-800"></span>
+          <span class="w-1.5 h-5 rounded-sm bg-teal-700"></span>
+          <span class="w-1.5 h-6 rounded-sm bg-amber-600"></span>
         </div>
-        <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-stone-900 mt-1">Indian Stock Market Daily Summary</h1>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="status-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-50 text-amber-800 border border-amber-200">Market Snapshot</span>
+            <span id="last-updated" class="text-xs font-medium text-stone-500">Post-Market Report</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight leading-tight mt-0.5">
+            <span class="text-stone-900">Bazaar</span><span class="text-teal-700">Brief</span>
+            <span class="hidden sm:inline text-xs font-medium text-stone-500 ml-1.5 align-middle">Markets, Flows &amp; Macro at Close</span>
+          </h1>
+        </div>
       </div>
       <nav class="flex flex-wrap gap-1.5" id="main-nav">
         <button data-tab="overview" class="nav-tab active px-3.5 py-1.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-stone-100 transition">Overview</button>
@@ -328,7 +340,7 @@ body { background-color: #F7F5F0; color: #1F2937; font-family: 'Inter', ui-sans-
 </main>
 
 <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-xs text-stone-500 border-t border-stone-200 mt-8">
-  Indian Stock Market Daily Summary • Updated weekdays after market close. For informational purposes only.
+  BazaarBrief — Daily Indian Market Summary • Updated weekdays after market close. For informational purposes only.
 </footer>
 
 <script>
