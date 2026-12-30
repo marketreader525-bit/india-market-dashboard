@@ -1,0 +1,309 @@
+{
+  "updated_at_ist": "Wednesday, December 30, 2026 • 11:15 AM IST",
+  "indices": [
+    {
+      "name": "BSE Sensex",
+      "symbol": "^BSESN",
+      "close": 82480.71,
+      "pts": 298.73,
+      "pct": 0.36,
+      "low": 82262.41,
+      "high": 82940.27,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nifty 50",
+      "symbol": "^NSEI",
+      "close": 25265.75,
+      "pts": -9.1,
+      "pct": -0.04,
+      "low": 25263.45,
+      "high": 25496.3,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nifty Bank",
+      "symbol": "^NSEBANK",
+      "close": 62858.35,
+      "pts": 8.6,
+      "pct": 0.01,
+      "low": 62849.65,
+      "high": 63366.25,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "India VIX",
+      "symbol": "^INDIAVIX",
+      "close": 12.81,
+      "pts": -0.29,
+      "pct": -2.18,
+      "low": 12.53,
+      "high": 13.14,
+      "date": "2026-12-30"
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Nifty PSU Bank",
+      "symbol": "^CNXPSUBANK",
+      "close": 9125.7,
+      "pts": 1.4,
+      "pct": 0.02,
+      "low": 9114.75,
+      "high": 9207.0,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nifty Metal",
+      "symbol": "^CNXMETAL",
+      "close": 11245.7,
+      "pts": -67.95,
+      "pct": -0.6,
+      "low": 11241.6,
+      "high": 11394.1,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nifty Pharma",
+      "symbol": "^CNXPHARMA",
+      "close": 31304.75,
+      "pts": -395.8,
+      "pct": -1.25,
+      "low": 31279.3,
+      "high": 31696.8,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nifty Bank",
+      "symbol": "^NSEBANK",
+      "close": 62858.35,
+      "pts": 8.6,
+      "pct": 0.01,
+      "low": 62849.65,
+      "high": 63366.25,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nifty Auto",
+      "symbol": "^CNXAUTO",
+      "close": 27959.6,
+      "pts": 3.55,
+      "pct": 0.01,
+      "low": 27930.15,
+      "high": 28284.25,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nifty IT",
+      "symbol": "^CNXIT",
+      "close": 31879.05,
+      "pts": 126.95,
+      "pct": 0.4,
+      "low": 31798.65,
+      "high": 32169.3,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nifty FMCG",
+      "symbol": "^CNXFMCG",
+      "close": 47542.05,
+      "pts": -3.15,
+      "pct": -0.01,
+      "low": 47389.25,
+      "high": 47992.65,
+      "date": "2026-12-30"
+    }
+  ],
+  "global": [
+    {
+      "name": "Kospi (SK)",
+      "symbol": "^KS11",
+      "close": 5171.73,
+      "pts": -66.71,
+      "pct": -1.27,
+      "low": 5137.86,
+      "high": 5184.06,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "close": 61025.54,
+      "pts": 269.73,
+      "pct": 0.44,
+      "low": 60507.19,
+      "high": 61155.06,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "close": 22783.26,
+      "pts": 287.17,
+      "pct": 1.28,
+      "low": 22421.68,
+      "high": 22797.34,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "FTSE 100",
+      "symbol": "^FTSE",
+      "close": 10945.5,
+      "pts": 7.5,
+      "pct": 0.07,
+      "low": 10923.0,
+      "high": 10975.6,
+      "date": "2026-12-29"
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "close": 7393.4,
+      "pts": -25.57,
+      "pct": -0.34,
+      "low": 7376.74,
+      "high": 7418.03,
+      "date": "2026-12-29"
+    }
+  ],
+  "macro": [
+    {
+      "name": "Brent Crude Oil",
+      "symbol": "BZ=F",
+      "close": 86.24,
+      "pts": -3.13,
+      "pct": -3.5,
+      "low": 85.96,
+      "high": 87.14,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "USD / INR",
+      "symbol": "INR=X",
+      "close": 93.64,
+      "pts": 0.14,
+      "pct": 0.15,
+      "low": 93.57,
+      "high": 93.72,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "US 10Y Treasury Yield",
+      "symbol": "^TNX",
+      "close": 5.06,
+      "pts": 0.03,
+      "pct": 0.56,
+      "low": 5.05,
+      "high": 5.08,
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Gold Futures",
+      "symbol": "GC=F",
+      "close": 3576.0,
+      "pts": 11.8,
+      "pct": 0.33,
+      "low": 3541.3,
+      "high": 3578.4,
+      "date": "2026-12-30"
+    }
+  ],
+  "news": [
+    {
+      "source": "Economic Times Markets",
+      "title": "Investors seek new winners on D-Street as blue-chip bets unravel",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms",
+      "published": "Wed, 30 Dec 2026 10:28:44 +0530"
+    },
+    {
+      "source": "Economic Times Markets",
+      "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
+      "published": "Wed, 30 Dec 2026 09:17:31 +0530"
+    },
+    {
+      "source": "Economic Times Markets",
+      "title": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
+      "published": "Wed, 30 Dec 2026 09:08:48 +0530"
+    },
+    {
+      "source": "Economic Times Markets",
+      "title": "HUDCO among 6 stocks showing RSI Trending Up",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms",
+      "published": "Wed, 30 Dec 2026 09:08:39 +0530"
+    },
+    {
+      "source": "Economic Times Markets",
+      "title": "ET Markets Poll: How high can Nifty go in 2027? Here's what 16 experts expect",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms",
+      "published": "Wed, 30 Dec 2026 08:47:05 +0530"
+    },
+    {
+      "source": "Economic Times Markets",
+      "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms",
+      "published": "Wed, 30 Dec 2026 08:37:13 +0530"
+    },
+    {
+      "source": "Economic Times Markets",
+      "title": "Dollar perched near 22-month high ahead of Fed minutes",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+      "published": "Wed, 30 Dec 2026 07:39:55 +0530"
+    },
+    {
+      "source": "Economic Times Markets",
+      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+      "published": "Wed, 30 Dec 2026 07:38:06 +0530"
+    },
+    {
+      "source": "LiveMint Markets",
+      "title": "Ambuja Cement shares jump 4% today after 40% fall in 2026 | Experts remain bullish; check target, returns",
+      "link": "https://www.livemint.com/market/stock-market-news/ambuja-cement-shares-jump-4-today-after-40-fall-in-2026-experts-remain-bullish-check-target-returns-11798605177799.html",
+      "published": "Wed, 30 Dec 2026 10:54:03 +0530"
+    },
+    {
+      "source": "LiveMint Markets",
+      "title": "Ashoka Buildcon share price jumps 9% on  ₹2,758 crore order win, but stock down 37% in 2026 | experts decode key levels",
+      "link": "https://www.livemint.com/market/ashoka-buildcon-share-price-jumps-9-on-rs-2-758-crore-order-win-but-stock-down-37-in-2026-experts-decode-key-levels-11798606905261.html",
+      "published": "Wed, 30 Dec 2026 10:46:49 +0530"
+    },
+    {
+      "source": "LiveMint Markets",
+      "title": "PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns",
+      "link": "https://www.livemint.com/market/stock-market-news/psu-dividend-stock-alert-indian-oil-record-date-today-ircon-rvnl-set-deadlines-for-dec-31-amount-stock-returns-11798607008786.html",
+      "published": "Wed, 30 Dec 2026 10:38:45 +0530"
+    },
+    {
+      "source": "LiveMint Markets",
+      "title": "IRCTC dividend 2026 record date: When to buy railway share to get highest-ever payout post stock split; Amount, deadline",
+      "link": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-record-date-when-to-buy-railway-share-to-get-highest-ever-payout-post-stock-split-amount-deadline-11798603869568.html",
+      "published": "Wed, 30 Dec 2026 10:15:15 +0530"
+    },
+    {
+      "source": "LiveMint Markets",
+      "title": "Sandisk shares have crashed 70% from their peak | Is it time to buy the dip?",
+      "link": "https://www.livemint.com/market/stock-market-news/sandisk-shares-have-crashed-70-from-their-peak-is-it-time-to-buy-the-dip-11798603410314.html",
+      "published": "Wed, 30 Dec 2026 10:07:05 +0530"
+    },
+    {
+      "source": "LiveMint Markets",
+      "title": "IRFC GST notice tax demand cut to  ₹50,000 from  ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?",
+      "link": "https://www.livemint.com/market/stock-market-news/irfc-gst-notice-tax-demand-cut-to-rs-50-000-from-rs-397-crore-stock-rises-3-buy-sell-or-hold-before-budget-2027-11798604684174.html",
+      "published": "Wed, 30 Dec 2026 10:02:43 +0530"
+    },
+    {
+      "source": "LiveMint Markets",
+      "title": "Why are Physicswallah shares rising today? Edutech stock jumps 4% after key acquisition | Check details, stock returns",
+      "link": "https://www.livemint.com/market/stock-market-news/why-are-physicswallah-shares-rising-today-edutech-stock-jumps-4-after-key-acquisition-check-details-stock-returns-11798603732568.html",
+      "published": "Wed, 30 Dec 2026 09:59:25 +0530"
+    },
+    {
+      "source": "LiveMint Markets",
+      "title": "Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?",
+      "link": "https://www.livemint.com/market/stock-market-news/jio-financial-services-shares-10-dip-in-one-month-reliance-group-stock-jumps-after-this-irdai-approval-buy-or-wait-11798602703763.html",
+      "published": "Wed, 30 Dec 2026 09:56:49 +0530"
+    }
+  ]
+}
