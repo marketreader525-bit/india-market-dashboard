@@ -1,309 +1,289 @@
 {
-  "updated_at_ist": "Wednesday, December 30, 2026 • 08:49 PM IST",
+  "updated_at_ist": "Thursday, December 31, 2026 • 08:48 PM IST",
   "indices": [
     {
       "name": "BSE Sensex",
       "symbol": "^BSESN",
-      "close": 81642.69,
-      "pts": -539.29,
-      "pct": -0.66,
-      "low": 81465.57,
-      "high": 82940.27,
-      "date": "2026-12-30"
+      "close": 82115.24,
+      "pts": 568.82,
+      "pct": 0.7,
+      "low": 81465.63,
+      "high": 82263.3,
+      "date": "2026-12-31"
     },
     {
       "name": "Nifty 50",
       "symbol": "^NSEI",
-      "close": 25078.65,
-      "pts": -196.2,
-      "pct": -0.78,
-      "low": 25027.25,
-      "high": 25496.3,
-      "date": "2026-12-30"
+      "close": 25309.9,
+      "pts": 231.25,
+      "pct": 0.92,
+      "low": 25045.1,
+      "high": 25309.9,
+      "date": "2026-12-31"
     },
     {
       "name": "Nifty Bank",
       "symbol": "^NSEBANK",
-      "close": 62653.45,
-      "pts": -196.3,
-      "pct": -0.31,
-      "low": 62397.25,
-      "high": 63366.25,
-      "date": "2026-12-30"
+      "close": 62959.55,
+      "pts": 306.1,
+      "pct": 0.49,
+      "low": 62260.05,
+      "high": 62959.55,
+      "date": "2026-12-31"
     },
     {
       "name": "India VIX",
       "symbol": "^INDIAVIX",
       "close": 13.39,
-      "pts": 0.29,
-      "pct": 2.19,
-      "low": 12.53,
-      "high": 13.7,
-      "date": "2026-12-30"
+      "pts": -0.0,
+      "pct": -0.02,
+      "low": 12.71,
+      "high": 13.8,
+      "date": "2026-12-31"
     }
   ],
   "sectors": [
     {
       "name": "Nifty PSU Bank",
       "symbol": "^CNXPSUBANK",
-      "close": 9117.85,
-      "pts": -6.45,
-      "pct": -0.07,
-      "low": 9045.3,
-      "high": 9207.0,
-      "date": "2026-12-30"
+      "close": 9123.75,
+      "pts": 5.9,
+      "pct": 0.06,
+      "low": 8998.85,
+      "high": 9123.85,
+      "date": "2026-12-31"
     },
     {
       "name": "Nifty Metal",
       "symbol": "^CNXMETAL",
-      "close": 11060.25,
-      "pts": -253.4,
-      "pct": -2.24,
-      "low": 10982.25,
-      "high": 11394.1,
-      "date": "2026-12-30"
+      "close": 11298.2,
+      "pts": 237.95,
+      "pct": 2.15,
+      "low": 11137.6,
+      "high": 11365.85,
+      "date": "2026-12-31"
     },
     {
       "name": "Nifty Pharma",
       "symbol": "^CNXPHARMA",
-      "close": 31622.25,
-      "pts": -78.3,
-      "pct": -0.25,
-      "low": 31179.6,
-      "high": 31696.8,
-      "date": "2026-12-30"
+      "close": 31290.4,
+      "pts": -331.85,
+      "pct": -1.05,
+      "low": 30773.85,
+      "high": 31520.3,
+      "date": "2026-12-31"
     },
     {
       "name": "Nifty Bank",
       "symbol": "^NSEBANK",
-      "close": 62653.45,
-      "pts": -196.3,
-      "pct": -0.31,
-      "low": 62397.25,
-      "high": 63366.25,
-      "date": "2026-12-30"
+      "close": 62959.55,
+      "pts": 306.1,
+      "pct": 0.49,
+      "low": 62260.05,
+      "high": 62959.55,
+      "date": "2026-12-31"
     },
     {
       "name": "Nifty Auto",
       "symbol": "^CNXAUTO",
-      "close": 27725.3,
-      "pts": -230.75,
-      "pct": -0.83,
-      "low": 27725.3,
-      "high": 28284.25,
-      "date": "2026-12-30"
+      "close": 28129.65,
+      "pts": 404.35,
+      "pct": 1.46,
+      "low": 27415.8,
+      "high": 28129.65,
+      "date": "2026-12-31"
     },
     {
       "name": "Nifty IT",
       "symbol": "^CNXIT",
-      "close": 31749.55,
-      "pts": -2.55,
-      "pct": -0.01,
-      "low": 31749.55,
-      "high": 32169.3,
-      "date": "2026-12-30"
+      "close": 32097.05,
+      "pts": 347.5,
+      "pct": 1.09,
+      "low": 31702.8,
+      "high": 32097.05,
+      "date": "2026-12-31"
     },
     {
       "name": "Nifty FMCG",
       "symbol": "^CNXFMCG",
-      "close": 46683.0,
-      "pts": -862.2,
-      "pct": -1.81,
-      "low": 46681.2,
-      "high": 47992.65,
-      "date": "2026-12-30"
+      "close": 47206.85,
+      "pts": 523.85,
+      "pct": 1.12,
+      "low": 46763.75,
+      "high": 47255.8,
+      "date": "2026-12-31"
     }
   ],
   "global": [
     {
       "name": "Kospi (SK)",
       "symbol": "^KS11",
-      "close": NaN,
-      "pts": NaN,
-      "pct": NaN,
-      "low": NaN,
-      "high": NaN,
+      "close": 5177.8,
+      "pts": -60.64,
+      "pct": -1.16,
+      "low": 5137.86,
+      "high": 5188.46,
       "date": "2026-12-30"
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "close": 60755.81,
-      "pts": 808.54,
-      "pct": 1.35,
-      "low": 60290.57,
-      "high": 60755.81,
-      "date": "2026-12-29"
+      "close": 61060.46,
+      "pts": 304.65,
+      "pct": 0.5,
+      "low": 60507.19,
+      "high": 61155.06,
+      "date": "2026-12-30"
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "close": 22723.81,
-      "pts": 227.72,
-      "pct": 1.01,
-      "low": 22421.68,
-      "high": 22797.34,
-      "date": "2026-12-30"
+      "close": 22773.48,
+      "pts": 49.67,
+      "pct": 0.22,
+      "low": 22564.56,
+      "high": 22773.48,
+      "date": "2026-12-31"
     },
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "close": 10959.77,
-      "pts": 14.27,
-      "pct": 0.13,
-      "low": 10946.75,
-      "high": 10986.97,
-      "date": "2026-12-30"
+      "close": 10954.15,
+      "pts": 5.55,
+      "pct": 0.05,
+      "low": 10939.94,
+      "high": 10981.5,
+      "date": "2026-12-31"
     },
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "close": 7392.97,
-      "pts": -0.43,
-      "pct": -0.01,
-      "low": 7387.72,
-      "high": 7401.7,
-      "date": "2026-12-30"
+      "close": 7293.11,
+      "pts": -38.33,
+      "pct": -0.52,
+      "low": 7280.3,
+      "high": 7322.6,
+      "date": "2026-12-31"
     }
   ],
   "macro": [
     {
-      "name": "Brent Crude Oil",
-      "symbol": "BZ=F",
-      "close": 84.93,
-      "pts": -4.44,
-      "pct": -4.97,
-      "low": 84.82,
-      "high": 87.14,
-      "date": "2026-12-30"
-    },
-    {
       "name": "USD / INR",
       "symbol": "INR=X",
-      "close": 93.68,
-      "pts": 0.18,
-      "pct": 0.19,
-      "low": 93.57,
-      "high": 93.76,
-      "date": "2026-12-30"
+      "close": 93.58,
+      "pts": 0.01,
+      "pct": 0.01,
+      "low": 93.46,
+      "high": 93.9,
+      "date": "2026-12-31"
     },
     {
       "name": "US 10Y Treasury Yield",
       "symbol": "^TNX",
-      "close": 5.07,
-      "pts": 0.0,
-      "pct": 0.04,
-      "low": 5.06,
-      "high": 5.09,
-      "date": "2026-12-30"
-    },
-    {
-      "name": "Gold Futures",
-      "symbol": "GC=F",
-      "close": 3564.1,
-      "pts": -0.1,
-      "pct": -0.0,
-      "low": 3531.7,
-      "high": 3583.0,
-      "date": "2026-12-30"
+      "close": 5.16,
+      "pts": 0.11,
+      "pct": 2.08,
+      "low": 5.13,
+      "high": 5.18,
+      "date": "2026-12-31"
     }
   ],
   "news": [
     {
       "source": "Economic Times Markets",
-      "title": "US Stock Market live: S&amp;P 500, Nasdaq rise at open as AI stocks rebound ahead of Fed minutes",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
-      "published": "Wed, 30 Dec 2026 18:36:47 +0530"
+      "title": "Dollar may wrong-foot bears again in 2027, say investors",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+      "published": "Thu, 31 Dec 2026 20:37:10 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "India's 10-year bond posts best day in a week as oil retreats",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
-      "published": "Wed, 30 Dec 2026 17:58:01 +0530"
+      "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+      "published": "Thu, 31 Dec 2026 18:52:16 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
-      "published": "Wed, 30 Dec 2026 17:49:09 +0530"
+      "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+      "published": "Thu, 31 Dec 2026 18:38:02 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
-      "published": "Wed, 30 Dec 2026 16:48:16 +0530"
+      "title": "US Stock Market live: US stocks open lower as AI concerns and rate hikes weigh on Wall Street",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
+      "published": "Thu, 31 Dec 2026 18:33:46 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
-      "published": "Wed, 30 Dec 2026 15:56:48 +0530"
+      "title": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
+      "published": "Thu, 31 Dec 2026 18:28:34 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Softer oil, US yields buoy India bonds ahead of New Year",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
-      "published": "Wed, 30 Dec 2026 14:30:08 +0530"
+      "title": "Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/aegis-logistics-among-8-stocks-hitting-52-week-highs-stock-rallies-up-to-29-in-a-month/slideshow/137200901.cms",
+      "published": "Thu, 31 Dec 2026 18:09:28 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
-      "published": "Wed, 30 Dec 2026 14:26:10 +0530"
+      "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
+      "published": "Thu, 31 Dec 2026 17:32:18 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "China issues $6 billion in special bonds for goods trade-in funds",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
-      "published": "Wed, 30 Dec 2026 14:25:23 +0530"
+      "title": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
+      "published": "Thu, 31 Dec 2026 17:31:07 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets",
-      "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html",
-      "published": "Wed, 30 Dec 2026 19:50:28 +0530"
+      "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
+      "link": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
+      "published": "Thu, 31 Dec 2026 20:25:00 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal",
-      "link": "https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html",
-      "published": "Wed, 30 Dec 2026 19:49:28 +0530"
+      "title": "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 billion",
+      "link": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
+      "published": "Thu, 31 Dec 2026 19:31:45 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Rahul Ghose stock picks: Will Nifty fall to 24,700? HFCL, Netweb Technologies, Black Box top buys for short-term",
-      "link": "https://www.livemint.com/market/stock-market-news/rahul-ghose-stock-picks-will-nifty-fall-to-24-700-hfcl-netweb-technologies-black-box-top-buys-for-shortterm-11798634532289.html",
-      "published": "Wed, 30 Dec 2026 18:28:01 +0530"
+      "title": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
+      "link": "https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html",
+      "published": "Thu, 31 Dec 2026 18:30:00 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "RBL Bank shares to be in focus after Delhi tax authorities drop  ₹164 crore GST demand; stock up 30% in 2026",
-      "link": "https://www.livemint.com/market/stock-market-news/rbl-bank-shares-to-be-in-focus-after-delhi-tax-authorities-drop-rs-164-crore-gst-demand-stock-up-30-in-2026-11798634900172.html",
-      "published": "Wed, 30 Dec 2026 18:28:01 +0530"
+      "title": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",
+      "link": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html",
+      "published": "Thu, 31 Dec 2026 18:25:28 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Nifty 50 prediction for tomorrow, 31 December: Can bulls stage a last-minute comeback before 2026 ends? Expert weigh in",
-      "link": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-31-december-can-bulls-stage-a-last-minute-comeback-before-2026-ends-expert-weigh-in-11798632565086.html",
-      "published": "Wed, 30 Dec 2026 18:12:32 +0530"
+      "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
+      "link": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
+      "published": "Thu, 31 Dec 2026 18:19:40 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
-      "link": "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html",
-      "published": "Wed, 30 Dec 2026 17:45:04 +0530"
+      "title": "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html",
+      "published": "Thu, 31 Dec 2026 18:15:08 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Lodha, Bharat Dynamics shares: Top 2 stocks to buy or sell in near term; check target price, stop loss by Nagaraj Shetti",
-      "link": "https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html",
-      "published": "Wed, 30 Dec 2026 17:29:07 +0530"
+      "title": "CUPID shares crash:  ₹28,550 crore gone in a month! 5 lessons for investors after a multibagger rally",
+      "link": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html",
+      "published": "Thu, 31 Dec 2026 17:28:07 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Arrow Greentech share price ends 1.4% higher despite market sell-off; 453% return in 5 years | Check technical targets",
-      "link": "https://www.livemint.com/market/stock-market-news/arrow-greentech-share-price-ends-higher-despite-market-sell-off-453-return-in-5-years-check-technical-targets-11798619291670.html",
-      "published": "Wed, 30 Dec 2026 17:18:23 +0530"
+      "title": "Stock market open or closed tomorrow on 1st day of New Year 2027? Sensex, Nifty trading on or off?",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-market-open-or-closed-tomorrow-on-1st-day-of-new-year-2027-sensex-nifty-trading-on-or-off-11798717896682.html",
+      "published": "Thu, 31 Dec 2026 17:25:39 +0530"
     }
   ]
 }
