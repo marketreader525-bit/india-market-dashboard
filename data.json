@@ -1,117 +1,117 @@
 {
-  "updated_at_ist": "Thursday, December 31, 2026 • 08:48 PM IST",
+  "updated_at_ist": "Friday, January 01, 2027 • 08:51 PM IST",
   "indices": [
     {
       "name": "BSE Sensex",
       "symbol": "^BSESN",
-      "close": 82115.24,
-      "pts": 568.82,
-      "pct": 0.7,
-      "low": 81465.63,
-      "high": 82263.3,
-      "date": "2026-12-31"
+      "close": 82228.83,
+      "pts": -20.36,
+      "pct": -0.02,
+      "low": 81782.66,
+      "high": 82373.7,
+      "date": "2027-01-01"
     },
     {
       "name": "Nifty 50",
       "symbol": "^NSEI",
-      "close": 25309.9,
-      "pts": 231.25,
-      "pct": 0.92,
-      "low": 25045.1,
-      "high": 25309.9,
-      "date": "2026-12-31"
+      "close": 25275.5,
+      "pts": -34.4,
+      "pct": -0.14,
+      "low": 25138.8,
+      "high": 25339.95,
+      "date": "2027-01-01"
     },
     {
       "name": "Nifty Bank",
       "symbol": "^NSEBANK",
-      "close": 62959.55,
-      "pts": 306.1,
-      "pct": 0.49,
-      "low": 62260.05,
-      "high": 62959.55,
-      "date": "2026-12-31"
+      "close": 62838.0,
+      "pts": -121.55,
+      "pct": -0.19,
+      "low": 62404.15,
+      "high": 63005.0,
+      "date": "2027-01-01"
     },
     {
       "name": "India VIX",
       "symbol": "^INDIAVIX",
-      "close": 13.39,
-      "pts": -0.0,
-      "pct": -0.02,
-      "low": 12.71,
-      "high": 13.8,
-      "date": "2026-12-31"
+      "close": 13.36,
+      "pts": -0.01,
+      "pct": -0.04,
+      "low": 13.02,
+      "high": 13.73,
+      "date": "2027-01-01"
     }
   ],
   "sectors": [
     {
       "name": "Nifty PSU Bank",
       "symbol": "^CNXPSUBANK",
-      "close": 9123.75,
-      "pts": 5.9,
-      "pct": 0.06,
-      "low": 8998.85,
-      "high": 9123.85,
-      "date": "2026-12-31"
+      "close": 9036.3,
+      "pts": -87.45,
+      "pct": -0.96,
+      "low": 9002.9,
+      "high": 9099.3,
+      "date": "2027-01-01"
     },
     {
       "name": "Nifty Metal",
       "symbol": "^CNXMETAL",
-      "close": 11298.2,
-      "pts": 237.95,
-      "pct": 2.15,
-      "low": 11137.6,
-      "high": 11365.85,
-      "date": "2026-12-31"
+      "close": 11207.75,
+      "pts": -90.45,
+      "pct": -0.8,
+      "low": 11171.0,
+      "high": 11259.8,
+      "date": "2027-01-01"
     },
     {
       "name": "Nifty Pharma",
       "symbol": "^CNXPHARMA",
-      "close": 31290.4,
-      "pts": -331.85,
-      "pct": -1.05,
-      "low": 30773.85,
-      "high": 31520.3,
-      "date": "2026-12-31"
+      "close": 31212.9,
+      "pts": -77.5,
+      "pct": -0.25,
+      "low": 31002.0,
+      "high": 31307.0,
+      "date": "2027-01-01"
     },
     {
       "name": "Nifty Bank",
       "symbol": "^NSEBANK",
-      "close": 62959.55,
-      "pts": 306.1,
-      "pct": 0.49,
-      "low": 62260.05,
-      "high": 62959.55,
-      "date": "2026-12-31"
+      "close": 62838.0,
+      "pts": -121.55,
+      "pct": -0.19,
+      "low": 62404.15,
+      "high": 63005.0,
+      "date": "2027-01-01"
     },
     {
       "name": "Nifty Auto",
       "symbol": "^CNXAUTO",
-      "close": 28129.65,
-      "pts": 404.35,
-      "pct": 1.46,
-      "low": 27415.8,
-      "high": 28129.65,
-      "date": "2026-12-31"
+      "close": 28273.25,
+      "pts": 143.6,
+      "pct": 0.51,
+      "low": 27966.3,
+      "high": 28458.25,
+      "date": "2027-01-01"
     },
     {
       "name": "Nifty IT",
       "symbol": "^CNXIT",
-      "close": 32097.05,
-      "pts": 347.5,
-      "pct": 1.09,
-      "low": 31702.8,
-      "high": 32097.05,
-      "date": "2026-12-31"
+      "close": 31888.05,
+      "pts": -209.0,
+      "pct": -0.65,
+      "low": 31789.9,
+      "high": 32153.95,
+      "date": "2027-01-01"
     },
     {
       "name": "Nifty FMCG",
       "symbol": "^CNXFMCG",
-      "close": 47206.85,
-      "pts": 523.85,
-      "pct": 1.12,
-      "low": 46763.75,
-      "high": 47255.8,
-      "date": "2026-12-31"
+      "close": 47397.25,
+      "pts": 190.4,
+      "pct": 0.4,
+      "low": 46962.15,
+      "high": 47503.65,
+      "date": "2027-01-01"
     }
   ],
   "global": [
@@ -148,20 +148,20 @@
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "close": 10954.15,
-      "pts": 5.55,
-      "pct": 0.05,
-      "low": 10939.94,
+      "close": 10960.3,
+      "pts": 11.7,
+      "pct": 0.11,
+      "low": 10939.9,
       "high": 10981.5,
       "date": "2026-12-31"
     },
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "close": 7293.11,
-      "pts": -38.33,
-      "pct": -0.52,
-      "low": 7280.3,
+      "close": 7265.61,
+      "pts": -65.83,
+      "pct": -0.9,
+      "low": 7217.92,
       "high": 7322.6,
       "date": "2026-12-31"
     }
@@ -170,120 +170,120 @@
     {
       "name": "USD / INR",
       "symbol": "INR=X",
-      "close": 93.58,
-      "pts": 0.01,
-      "pct": 0.01,
-      "low": 93.46,
-      "high": 93.9,
-      "date": "2026-12-31"
+      "close": 93.56,
+      "pts": -0.13,
+      "pct": -0.13,
+      "low": 93.48,
+      "high": 93.71,
+      "date": "2027-01-01"
     },
     {
       "name": "US 10Y Treasury Yield",
       "symbol": "^TNX",
-      "close": 5.16,
-      "pts": 0.11,
-      "pct": 2.08,
+      "close": 5.2,
+      "pts": 0.14,
+      "pct": 2.85,
       "low": 5.13,
-      "high": 5.18,
+      "high": 5.21,
       "date": "2026-12-31"
     }
   ],
   "news": [
     {
       "source": "Economic Times Markets",
-      "title": "Dollar may wrong-foot bears again in 2027, say investors",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
-      "published": "Thu, 31 Dec 2026 20:37:10 +0530"
+      "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+      "published": "Fri, 01 Jan 2027 20:44:25 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
-      "published": "Thu, 31 Dec 2026 18:52:16 +0530"
+      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
+      "published": "Fri, 01 Jan 2027 19:14:33 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
-      "published": "Thu, 31 Dec 2026 18:38:02 +0530"
+      "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
+      "published": "Fri, 01 Jan 2027 18:59:12 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "US Stock Market live: US stocks open lower as AI concerns and rate hikes weigh on Wall Street",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
-      "published": "Thu, 31 Dec 2026 18:33:46 +0530"
+      "title": "US Treasury selloff drags India bonds to 2-month low",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
+      "published": "Fri, 01 Jan 2027 17:57:41 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
-      "published": "Thu, 31 Dec 2026 18:28:34 +0530"
+      "title": "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms",
+      "published": "Fri, 01 Jan 2027 17:33:17 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/aegis-logistics-among-8-stocks-hitting-52-week-highs-stock-rallies-up-to-29-in-a-month/slideshow/137200901.cms",
-      "published": "Thu, 31 Dec 2026 18:09:28 +0530"
+      "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
+      "published": "Fri, 01 Jan 2027 16:35:46 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
-      "published": "Thu, 31 Dec 2026 17:32:18 +0530"
+      "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
+      "published": "Fri, 01 Jan 2027 11:58:37 +0530"
     },
     {
       "source": "Economic Times Markets",
-      "title": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
-      "published": "Thu, 31 Dec 2026 17:31:07 +0530"
+      "title": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
+      "published": "Fri, 01 Jan 2027 11:43:51 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
-      "link": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
-      "published": "Thu, 31 Dec 2026 20:25:00 +0530"
+      "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise  ₹1,500 cr; key details of both issues",
+      "link": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
+      "published": "Fri, 01 Jan 2027 20:23:07 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 billion",
-      "link": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
-      "published": "Thu, 31 Dec 2026 19:31:45 +0530"
+      "title": "IRCON International shares to be in focus as JV bags  ₹920 crore Gujarat Metro order; stock down 71% from peak",
+      "link": "https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html",
+      "published": "Fri, 01 Jan 2027 19:28:37 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
-      "link": "https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html",
-      "published": "Thu, 31 Dec 2026 18:30:00 +0530"
+      "title": "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-where-to-invest-experts-favour-capex-defence-industrials-and-select-consumption-stocks-11798805146628.html",
+      "published": "Fri, 01 Jan 2027 18:53:05 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",
-      "link": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html",
-      "published": "Thu, 31 Dec 2026 18:25:28 +0530"
+      "title": "Pulse of the Street: Benchmarks end week flat as West Asia tensions push oil above $90",
+      "link": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html",
+      "published": "Fri, 01 Jan 2027 18:52:49 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
-      "link": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
-      "published": "Thu, 31 Dec 2026 18:19:40 +0530"
+      "title": "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
+      "link": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html",
+      "published": "Fri, 01 Jan 2027 17:46:15 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html",
-      "published": "Thu, 31 Dec 2026 18:15:08 +0530"
+      "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+      "link": "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html",
+      "published": "Fri, 01 Jan 2027 17:23:56 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "CUPID shares crash:  ₹28,550 crore gone in a month! 5 lessons for investors after a multibagger rally",
-      "link": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html",
-      "published": "Thu, 31 Dec 2026 17:28:07 +0530"
+      "title": "Dividend stocks: 6 firms that increased amount by up to 1640% in 2026; Chennai Petroleum, Indo Borax, Jeena Sikho, more",
+      "link": "https://www.livemint.com/market/stock-market-news/dividend-stocks-6-firms-that-increased-amount-by-up-to-1640-in-2026-chennai-petroleum-indo-borax-jeena-sikho-lifecare-11798802289763.html",
+      "published": "Fri, 01 Jan 2027 16:52:35 +0530"
     },
     {
       "source": "LiveMint Markets",
-      "title": "Stock market open or closed tomorrow on 1st day of New Year 2027? Sensex, Nifty trading on or off?",
-      "link": "https://www.livemint.com/market/stock-market-news/stock-market-open-or-closed-tomorrow-on-1st-day-of-new-year-2027-sensex-nifty-trading-on-or-off-11798717896682.html",
-      "published": "Thu, 31 Dec 2026 17:25:39 +0530"
+      "title": "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict",
+      "link": "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html",
+      "published": "Fri, 01 Jan 2027 16:44:39 +0530"
     }
   ]
 }
